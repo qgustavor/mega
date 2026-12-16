@@ -1,5 +1,8 @@
 # MEGAJS
 
+> [!CAUTION]
+> This project was abandoned. More info here: https://github.com/qgustavor/mega/discussions/273
+
 Unofficial JavaScript SDK for MEGA
 
 **API documentation and examples are available in the website: [https://mega.js.org/](https://mega.js.org/)**
